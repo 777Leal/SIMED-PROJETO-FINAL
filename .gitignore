@@ -8,3 +8,12 @@ __pycache__/
 # Pastas de IDE (opcional)
 .vscode/
 .idea/
+
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.swp
+*.DS_Store
+.env
+venv/
